@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Linux | chengguihu</title>
   <meta name="description" content="常用的 Linux 命令、Vim 编辑、Shell 语法与 Crontab 定时速查。" />
-  <link rel="stylesheet" href="css/style.css?v=20261024a" />
+  <link rel="stylesheet" href="css/style.css?v=20261220a" />
   <style>
     /* Linux 速查页专用样式（仅本页生效） */
     .doc-toc { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 26px; }
@@ -317,7 +317,12 @@
           <tr>
             <td><code>/lib</code></td>
             <td class="desc">共享库与内核模块</td>
-            <td class="desc">程序运行依赖的动态链接库（<code>.so</code>）与内核模块 <code>/lib/modules</code>。现代发行版多数已并入 <code>/usr/lib</code>。</td>
+            <td class="desc">lib 是库（library）的缩写，存放系统动态链接共享库（<code>.so</code>）与内核模块 <code>/lib/modules</code>，几乎所有应用程序都会用到这里的共享库。现代发行版多数已并入 <code>/usr/lib</code>。</td>
+          </tr>
+          <tr>
+            <td><code>/mnt</code></td>
+            <td class="desc">临时挂载点</td>
+            <td class="desc">手动临时挂载外部存储的目录，传统上光驱就挂在这里（如 <code>/mnt/cdrom</code>）；U 盘、NFS 等临时挂载也可放这。桌面发行版现多用 <code>/media</code> 自动挂载。</td>
           </tr>
           <tr>
             <td><code>/opt</code></td>
@@ -327,7 +332,7 @@
           <tr>
             <td><code>/usr</code></td>
             <td class="desc">用户级程序与资源</td>
-            <td class="desc">只读的系统程序、库与文档：<code>/usr/bin</code>、<code>/usr/lib</code>、<code>/usr/share</code>、<code>/usr/local</code>。通常是体积最大的目录之一。</td>
+            <td class="desc">类似 Windows 下的 Program Files，存放用户级程序与资源：<code>/usr/bin</code>、<code>/usr/lib</code>、<code>/usr/share</code>、<code>/usr/local</code>。通常是体积最大的目录之一。</td>
           </tr>
           <tr>
             <td><code>/var</code></td>
